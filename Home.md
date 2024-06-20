@@ -80,7 +80,7 @@ Give an exact value in the filter.
 Datalist Filter
 
 ### Overview
-Give an exact value in the filter.
+Filter data from multiple columns.
 
 ![Screenshot from 2024-06-19 14-08-14](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/a502d49e-793d-4b9b-9306-33662fc2f9cc)
 
@@ -92,6 +92,80 @@ Give an exact value in the filter.
 * _Error Loading Message_ - Set custom message when error loading the data
 
 ![Screenshot from 2024-06-19 14-10-39](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/2b0f8eb2-b0fa-4c3a-a27a-8aa9ae2fd9ae)
+
+## Operator Filter
+
+### Plugin Type
+
+Datalist Filter
+
+### Overview
+Filter data using comparison operators.
+
+![Screenshot from 2024-06-20 09-48-38](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/3ff542a6-e96f-4d29-8b5c-d2910bd9413a)
+
+### Plugin Properties
+* _Default Value_ - Give a default value.
+* _Operator Type_ - Set the operator type.
+* _Default Operator_ - Set the default operator.
+
+![Screenshot from 2024-06-20 09-49-27](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/39df3614-84b7-4b09-bf9d-829d0d26d45a)
+
+## Process Assignment
+
+### Plugin Type
+
+Datalist Filter
+
+### Overview
+Filter data by using activity id from process name.
+
+![Screenshot from 2024-06-20 10-01-15](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/e0658bc2-9aa1-44f7-baea-40ac6270ef97)
+
+### Plugin Properties
+* _Process_ - Select the process name.
+
+![Screenshot from 2024-06-20 10-05-27](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/f359da37-8d49-404b-876a-6eecc44c3f23)
+
+## Options Label
+
+### Plugin Type
+
+Datalist Filter
+
+### Overview
+Filter data by using options binder
+
+![Screenshot from 2024-06-20 10-24-20](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/47f32bd2-acf4-47ef-83f7-8248043fe3ce)
+
+### Plugin Properties
+* _Default Value_ - Set the default value.
+* _Options Binder_ - Select the options binder.
+* _Filter On_ - Select what data that want to be filter on.
+
+![Screenshot from 2024-06-20 10-38-30](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/8c35595c-d118-4f39-b8fd-90c7d4af77db)
+
+## Select Box
+
+### Plugin Type
+
+Datalist Filter
+
+### Overview
+Filter data by giving the custom label and using select box
+
+![Screenshot from 2024-06-20 14-48-18](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/3c09f9fb-618e-4943-8486-2cdd1d967eb4)
+
+### Plugin Properties
+* _Default Value_ - Set the default value.
+* _Table_
+     * _Value_ - Give the exact value if the filter.
+     * _Label_ - Give the custom label to the value.
+* _Or Choose Options Binder_ - Select the options binder.
+* _Size (px)_ - Customize the size of the select box.
+* _Multivalue_ - Check if the selection can be multivalue.
+
+![Screenshot from 2024-06-20 14-51-49](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/assets/163494849/3a877fcc-0596-4f7f-a348-6ac8ff620800)
 
 # Version History
 
